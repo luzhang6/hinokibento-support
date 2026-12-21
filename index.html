@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hinoki Bento — Cozy Daily Packing Puzzle for iOS</title>
+  <link rel="icon" type="image/png" href="./icon.png" />
+  <meta name="description" content="Pack a cozy Japanese wooden lunchbox in 60 seconds a day. Snap dishes into place, satisfy clever flavor rules, and collect wooden boxes on iOS." />
+  <meta property="og:title" content="Hinoki Bento — Cozy Daily Packing Puzzle for iOS" />
+  <meta property="og:description" content="Pack a cozy Japanese wooden lunchbox in 60 seconds a day. Zero forced ads, 100% private." />
+  <meta property="og:image" content="./icon.png" />
+  <style>
+    :root {
+      --bg-top: #fdf5e8;
+      --bg-bot: #f2e3ce;
+      --wood: #966439;
+      --wood-dark: #6b4423;
+      --accent: #d6593d;
+      --text: #3b2818;
+      --muted: #6f5742;
+      --card: rgba(255, 255, 255, 0.92);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "Helvetica Neue", sans-serif;
+      color: var(--text);
+      background: linear-gradient(180deg, var(--bg-top), var(--bg-bot));
+      min-height: 100vh;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 36px;
+    }
+    .app-icon {
+      width: 96px;
+      height: 96px;
+      border-radius: 22px;
+      box-shadow: 0 12px 28px rgba(59, 40, 24, 0.22);
+      margin-bottom: 16px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--wood);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 999px;
+      letter-spacing: 0.4px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 40px;
+      letter-spacing: -0.6px;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 18px;
+      margin: 0 auto;
+      max-width: 520px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin: 32px 0;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: 0 8px 24px rgba(59, 40, 24, 0.08);
+    }
+    .card h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+    }
+    .card p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .support {
+      background: var(--card);
+      border-radius: 22px;
+      padding: 26px;
+      box-shadow: 0 8px 24px rgba(59, 40, 24, 0.08);
+      margin-top: 24px;
+    }
+    .support h2 { margin-top: 0; }
+    a { color: var(--accent); font-weight: 600; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img class="app-icon" src="./icon.png" alt="Hinoki Bento App Icon" />
+      <div><div class="badge">🍱 iOS PUZZLE GAME</div></div>
+      <h1>Hinoki Bento</h1>
+      <p class="subtitle">Pack a cozy Japanese wooden lunchbox in 60 seconds a day. Snap dishes into place, satisfy clever flavor rules, and collect wooden boxes.</p>
+    </header>
+
+    <section class="grid">
+      <div class="card">
+        <h3>☀️ Daily Bento Ritual</h3>
+        <p>One fresh worldwide puzzle every day with streak tracking, Streak Shield, and spoiler-free emoji share cards.</p>
+      </div>
+      <div class="card">
+        <h3>🍵 Endless Zen &amp; 32 Orders</h3>
+        <p>Relax across 4 handcrafted-feel chapters or unwind in Endless Zen with selectable 4×4, 4×5, and 5×5 wooden boxes.</p>
+      </div>
+      <div class="card">
+        <h3>📖 12-Dish Cookbook</h3>
+        <p>Discover all 12 illustrated Japanese dishes to unlock foodie notes and the secret Master Porcelain box.</p>
+      </div>
+    </section>
+
+    <section class="support" id="support">
+      <h2>Support &amp; FAQ</h2>
+      <p><strong>How do I restore my Hinoki Club subscription or Forever Chef Pass?</strong><br />
+      Open <em>Hinoki Bento → Shop → Restore Purchases</em> (or tap <em>Restore Purchases</em> on the Hinoki Club screen) while signed into the same Apple ID.</p>
+      <p><strong>How do I cancel or manage a subscription?</strong><br />
+      On your iPhone, go to <em>Settings → Apple ID → Subscriptions → Hinoki Bento</em>.</p>
+      <p><strong>Need help or found a bug?</strong><br />
+      Email us at <a href="mailto:luz94103@gmail.com">luz94103@gmail.com</a>.</p>
+    </section>
+
+    <footer>
+      <p>
+        <a href="./privacy.html">Privacy Policy &amp; Terms</a> &nbsp;•&nbsp;
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard EULA</a>
+      </p>
+      <p>© 2026 Lu Zhang. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
